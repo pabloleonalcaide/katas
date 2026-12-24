@@ -51,7 +51,7 @@ export class StringCalculator {
     return numbersString.substring(2, 3)
   }
 
-  private ensureValidNumbers(numbers: Number[]): void {
+  private ensureValidNumbers(numbers: number[]): void {
     let errors = numbers.filter(number => number < 0);
     if (errors.length > 0)
       throw new NoNegativeNumbersAllowed("No Negative Numbers Allowed, received: " + errors.toString())

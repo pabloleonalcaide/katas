@@ -2,7 +2,7 @@
   "name": "manhattan_distance_kata",
   "version": "1.0.0",
   "license": "MIT",
-  "author" : "Boilerplate from Charles Ahmadzadeh <superzadeh@outlook.com>",
+  "author": "Boilerplate from Charles Ahmadzadeh <superzadeh@outlook.com>",
   "scripts": {
     "test": "yarn lint && yarn compile && cross-env NODE_ENV=test jest",
     "test:ci": "yarn test --ci --maxWorkers=2 --verbose --coverage",
@@ -11,24 +11,21 @@
     "test:update": "yarn test -u",
     "test:watch": "yarn test --watchAll",
     "lint": "yarn lint:ts",
-    "lint:ts": "tslint src/**/*.ts",
+    "lint:ts": "eslint src",
     "compile": "yarn lint && yarn compile:ts",
     "compile:watch": "yarn compile:ts -w",
     "compile:ts": "tsc --project tsconfig.json"
   },
-  "dependencies": {
-  },
   "devDependencies": {
-    "@types/jest": "23.3.2",
-    "@types/node": "10.10.3",
-    "babel-core": "6.26.3",
-    "babel-jest": "23.6.0",
-    "cross-env": "5.2.0",
-    "jest": "23.6.0",
-    "ts-jest": "23.1.4",
-    "tslint": "5.11.0",
-    "tslint-config-prettier": "1.14.0",
-    "typescript": "3.0.1"
+    "@eslint/js": "^10.0.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "cross-env": "^10.1.0",
+    "eslint": "^10.17.0",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.77.0"
   },
   "jest": {
     "testEnvironment": "node",

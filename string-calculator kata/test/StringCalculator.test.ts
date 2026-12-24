@@ -30,7 +30,7 @@ describe('StringCalculator Add method', () =>{
     it('should throw an Exception when negative numbers are provided', () => {
       expect( 
         () => stringCalculator.add("//;\n1;2;-3;-4")
-        ).toThrowError(NoNegativeNumbersAllowed);
+        ).toThrow(NoNegativeNumbersAllowed);
     })
 
     it('should ignore numbers higher than 1000', () => {

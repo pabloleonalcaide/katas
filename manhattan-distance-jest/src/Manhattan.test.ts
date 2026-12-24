@@ -9,7 +9,7 @@ describe('Manhattan Distance Kata', () => {
   it('Should throw InvalidParamsError if some Point is not defined', () => {
     const goodPoint = new Point(1, 2)
 
-    expect(() => manhattan.manhattanDistance(goodPoint, null)).toThrowError(InvalidParamsError)
+    expect(() => manhattan.manhattanDistance(goodPoint, null)).toThrow(InvalidParamsError)
   })
 
 

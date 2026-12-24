@@ -7,7 +7,9 @@
     "removeComments": true,
     "preserveConstEnums": true,
     "sourceMap": true,
-    "lib": ["es6"],
+    "lib": ["es2021"],
+    "target": "es2021",
+    "skipLibCheck": true,
     "outDir": "lib",
     "alwaysStrict": true,
     "types": ["node", "jest"]

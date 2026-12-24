@@ -5,7 +5,7 @@ class Point {
     readonly axisY: number
   
   constructor(axisX: number, axisY: number) {
-    this.axisX = axisX,
+    this.axisX = axisX
     this.axisY = axisY
   }
 
